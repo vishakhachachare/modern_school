@@ -8,22 +8,26 @@
 </head>
 <body>
 
+  <!-- Header / Navbar -->
   <header>
     <h1>Bright Future School</h1>
-    <nav>
+    <nav id="navbar">
       <a href="#about">About</a>
-      <a href="#programs">Programs</a>
-      <a href="#admissions">Admissions</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#testimonials">Testimonials</a>
       <a href="#contact">Contact</a>
     </nav>
+    <div class="menu-toggle" id="menu-toggle">☰</div>
   </header>
 
+  <!-- Hero Section -->
   <section class="hero">
     <h2>Empowering Young Minds</h2>
     <p>Join us in a journey of discovery and growth.</p>
-    <a class="cta" href="#admissions">Apply Now</a>
+    <a class="cta" href="#contact">Enroll Now</a>
   </section>
 
+  <!-- About Section -->
   <section id="about" class="info">
     <div class="card">
       <h3>Our Mission</h3>
@@ -39,9 +43,52 @@
     </div>
   </section>
 
+  <!-- Gallery Section -->
+  <section id="gallery" class="gallery">
+    <h2>School Gallery</h2>
+    <div class="gallery-slider">
+      <img src="https://placehold.co/400x250?text=Campus+1" alt="Campus 1">
+      <img src="https://placehold.co/400x250?text=Event+2" alt="Event 2">
+      <img src="https://placehold.co/400x250?text=Library+3" alt="Library 3">
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section id="testimonials" class="testimonials">
+    <h2>What Our Students Say</h2>
+    <div class="testimonial-card">
+      <p>"Bright Future School changed my life! The teachers are amazing."</p>
+      <h4>- Priya Sharma</h4>
+    </div>
+    <div class="testimonial-card">
+      <p>"Best learning environment I’ve ever experienced."</p>
+      <h4>- Ayaan Mehta</h4>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <form>
+      <input type="text" placeholder="Full Name" required>
+      <input type="email" placeholder="Email Address" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
   <footer>
     <p>© 2025 Bright Future School. All rights reserved.</p>
   </footer>
 
+  <!-- JavaScript for Navbar Toggle -->
+  <script>
+    const toggle = document.getElementById('menu-toggle');
+    const navbar = document.getElementById('navbar');
+    toggle.addEventListener('click', () => {
+      navbar.classList.toggle('active');
+    });
+  </script>
 </body>
 </html>
