@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>School Admission</title>
+  <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="admission.html">Admissions</a>
+      <!-- Add more links as needed -->
+    </nav>
+  </header>
+
+  <section class="admission-section">
+    <h2>Admission Form</h2>
+    <form class="admission-form">
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="dob">Date of Birth:</label>
+      <input type="date" id="dob" name="dob" required>
+
+      <label for="grade">Applying for Grade:</label>
+      <select id="grade" name="grade" required>
+        <option value="">Select Grade</option>
+        <option value="nursery">Nursery</option>
+        <option value="1">1st Grade</option>
+        <option value="2">2nd Grade</option>
+        <!-- Add more options -->
+      </select>
+
+      <label for="email">Parent's Email:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="phone">Parent's Phone:</label>
+      <input type="tel" id="phone" name="phone" required>
+
+      <label for="message">Message:</label>
+      <textarea id="message" name="message" rows="4"></textarea>
+
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+</body>
+</html>
