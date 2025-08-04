@@ -1,0 +1,48 @@
+/* Calendar Section */
+.event-section, .blog-section {
+  padding: 60px 0;
+  background-color: #f8f9fa;
+}
+
+.event-section h2,
+.blog-section h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.calendar ul {
+  list-style: none;
+  max-width: 600px;
+  margin: auto;
+  padding: 0;
+  font-size: 1.1rem;
+}
+
+.calendar li {
+  background-color: #ffffff;
+  border-left: 5px solid #003366;
+  padding: 15px 20px;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Blog Cards */
+.blog-card {
+  background-color: #ffffff;
+  max-width: 700px;
+  margin: 20px auto;
+  padding: 25px;
+  border-left: 5px solid #ffcc00;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.blog-card h3 {
+  color: #003366;
+  margin-bottom: 10px;
+}
+
+.blog-card p {
+  margin: 5px 0;
+  line-height: 1.6;
+}
